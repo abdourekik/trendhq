@@ -1,0 +1,15 @@
+# Binaries
+trendhq
+dist/
+*.exe
+
+# Go
+vendor/
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
